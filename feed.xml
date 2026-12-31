@@ -3,12 +3,132 @@
     <title>行思之間 | 活在當下</title>
     <link href="https://aihwai.github.io/feed.xml" rel="self" />
     <link href="https://aihwai.github.io" />
-    <updated>2026-12-14T10:22:12+08:00</updated>
+    <updated>2026-12-31T09:25:35+08:00</updated>
     <author>
         <name>Ming-Hwai Lin</name>
     </author>
     <id>https://aihwai.github.io</id>
 
+    <entry>
+        <title>100萬的投資策略比較(未含海外投資)</title>
+        <author>
+            <name>Ming-Hwai Lin</name>
+        </author>
+        <link href="https://aihwai.github.io/blog/100wan-de-tou-zi-ce-lue-bi-jiaowei-han-hai-wai-tou-zi/"/>
+        <id>https://aihwai.github.io/blog/100wan-de-tou-zi-ce-lue-bi-jiaowei-han-hai-wai-tou-zi/</id>
+
+        <updated>2026-12-31T09:21:00+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    1996 年初把 100 萬元存進銀行，十年後領回約&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>1996 年初把 100 萬元存進銀行，十年後領回約 150 萬。2016 年初做一樣的事，十年後領回約 112 萬。存法沒變，換了一個年代，就少了 38 萬。</p>
+<p>我把同樣的 100 萬元放進七種常見的理財方式，各走一次 1996–2005、2006–2015、2016–2025 三個十年，看看最後變成多少。<a href="https://aihwai.github.io/media/files/one-million-ten-years.html" target="_blank" rel="noopener"></a><a href="https://aihwai.github.io/media/files/HL_million_investment.html" target="_blank" rel="noopener noreferrer"></a></p>
+<p><a href="https://aihwai.github.io/media/files/HL_million_investment.html" target="_blank" rel="noopener noreferrer">用 100 枚彩色金幣排成的 100 萬，點選打開互動版簡報</a></p>
+<figure>
+<figcaption>點圖打開互動版，可以自己拉滑桿試算。</figcaption>
+</figure>
+<h4>這篇整理給剛開始領薪水、還在想錢該放哪裡的年輕人。</h4>
+<h2>先看結果</h2>
+<table>
+<thead>
+<tr>
+<th>100 萬元放十年（萬元）</th>
+<th style="text-align: right;">1996–2005</th>
+<th style="text-align: right;">2006–2015</th>
+<th style="text-align: right;">2016–2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定存</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">112</td>
+</tr>
+<tr>
+<td>外匯（美元）</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">119</td>
+</tr>
+<tr>
+<td>債券型 ETF</td>
+<td style="text-align: right;">236</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">121</td>
+</tr>
+<tr>
+<td>銀行基金</td>
+<td style="text-align: right;">195</td>
+<td style="text-align: right;">134</td>
+<td style="text-align: right;">248</td>
+</tr>
+<tr>
+<td>黃金</td>
+<td style="text-align: right;">159</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">392</td>
+</tr>
+<tr>
+<td>市值型 ETF</td>
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">174</td>
+<td style="text-align: right;">583</td>
+</tr>
+<tr>
+<td>股票（台積電）</td>
+<td style="text-align: right;">945</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">1,411</td>
+</tr>
+</tbody>
+</table>
+<p>最近這十年差最多。買台積電變成 1,411 萬，放定存是 112 萬，差了十二倍。</p>
+<p>看到台積電那一列，先別懊惱。1996 年沒有人知道哪一家會贏，這是事後才看得到的答案。下面談冠軍的時候，我先不算它。</p>
+<h2>三個十年，換了三個冠軍</h2>
+<p><strong>1996–2005，債券型 ETF。</strong>2000 年網路泡沫破掉，台股大盤一年跌了 44%。市值型 ETF 十年下來只有 136 萬，大致和定存差不多。債券有債息，又碰上美元升值，走到 236 萬。</p>
+<p><strong>2006–2015，黃金。</strong>2008 年金融海嘯，0050 一年跌了 43%，後來的反彈把市值型 ETF 帶回 174 萬。黃金在同一段時間變成 207 萬。</p>
+<p><strong>2016–2025，市值型 ETF。</strong>AI 帶動台股，市值型 ETF 變成 583 萬，黃金也有 392 萬。第一個十年的冠軍債券，這次只有 121 萬。</p>
+<p>照著上一個十年的第一名去買，兩次都買不到下一個第一名。</p>
+<h2>每一種都有代價</h2>
+<ul>
+<li><strong>定存怕物價上漲。</strong>近十年 100 萬變成 112 萬，物價也漲了約 16%，實際只買得到當初 97 萬的東西。</li>
+<li><strong>外匯怕台幣升值。</strong>1995 到 2025 年，每年年底的匯率都在 27 到 35 元之間來回。最近十年換美元，匯差賠了約 4 萬，靠利息才走到 119 萬。</li>
+<li><strong>債券怕利率上升。</strong>2022 年美國快速升息，十年期公債一年賠掉 18%。</li>
+<li><strong>基金怕長期費用。</strong>假設每年費用 1.8%、申購費 1.5%，100 萬放 30 年，會被拿走約 499 萬，占全部成果的四成多。</li>
+<li><strong>黃金怕漫長的等待。</strong>它不會生利息，1996 到 2000 年還跌了 14%，之後才開始漲。</li>
+<li><strong>個股怕選錯公司。</strong>宏達電在 2011 年 7 月是 893 元，2015 年 8 月剩 57.5 元。就算股利全部再投入，100 萬也只剩約 8 萬。</li>
+</ul>
+<h2>跌掉四成的時候，你會怎麼做？</h2>
+<p>假設你在 2005 年底買進 100 萬元的市值型 ETF，三年後只剩 76 萬，新聞天天都在談金融海嘯。你會賣掉，還是抱著？</p>
+<figure><img loading="lazy" style="max-width: 100%; height: auto;" src="https://aihwai.github.io/media/files/one-million-2008.png" alt="折線圖：2008 年底剩 76 萬。繼續抱著，2025 年底是 1,013 萬；賣掉改存定存，是 94 萬" width="1600" height="780" data-is-external-image="true"></figure>
+<figure class="post__image"><img loading="lazy"  src="https://aihwai.github.io/media/posts/31/one-million-2008.png" alt="" width="1600" height="780" sizes="(max-width: 48em) 100vw, 768px" srcset="https://aihwai.github.io/media/posts/31/responsive/one-million-2008-xs.png 300w ,https://aihwai.github.io/media/posts/31/responsive/one-million-2008-sm.png 480w ,https://aihwai.github.io/media/posts/31/responsive/one-million-2008-md.png 768w"></figure>
+<p>我們現在看得到結局，當時的人看不到，下一次也沒有人能保證會漲回來。所以投入之前，先問自己：如果這筆錢跌掉四成，我能不能不動它？</p>
+<h2>每個月 5,000 元，也可以開始</h2>
+<p>剛出社會，手上通常沒有 100 萬。換成每個月投入 5,000 元到市值型 ETF，從 1996 年起連續 30 年，自己拿出 180 萬，最後累積約 1,358 萬。代價是要撐過 2000 年、2008 年和 2022 年的大跌。</p>
+<p>如果不想猜下一個冠軍，可以把錢分散。舉個例子：市值型 ETF 四成、債券型 ETF 三成、黃金兩成、定存一成，每年底調回原本的比例。三個十年的結果是 188 萬、192 萬和 304 萬，每次都贏過定存，也沒有一次拿到第一。這個比例是看著歷史挑出來的，只能說明分散的效果，不代表未來也會一樣。</p>
+<p>年代由不得我們選。能決定的是早一點開始、把錢分散，還有下跌時不急著離場。</p>
+<h2>自己動手試試看</h2>
+<p>我請AI把這些數字做成一份<a href="https://aihwai.github.io/media/files/one-million-ten-years.html" target="_blank" rel="noopener">互動版</a><a href="https://aihwai.github.io/media/files/HL_million_investment.html" target="_blank" rel="noopener noreferrer"></a>簡報，用一枚一枚的金幣把結果堆出來。你可以改變基金費用、調整資產比例，也可以試算每個月投入的金額。用手機看的話，轉成橫向最清楚，點空白處或往左滑就會換頁。</p>
+<h2>數字怎麼算的</h2>
+<p>全部用歷史資料試算，換算成台幣，沒有扣稅和交易成本。</p>
+<ul>
+<li><strong>定存：</strong><a href="https://www.cbc.gov.tw/public/data/economic/statistics/key/interest-y.pdf" target="_blank" rel="noopener">中央銀行</a>公布的一年期定存牌告利率，每年到期續存。</li>
+<li><strong>外匯：</strong>美元兌台幣<a href="https://github.com/datasets/exchange-rates" target="_blank" rel="noopener">年底匯率</a>，利息以三個月美國國庫券代表。</li>
+<li><strong>債券型 ETF 和黃金：</strong><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html" target="_blank" rel="noopener">紐約大學 Damodaran 教授整理的歷年報酬</a>。債券以十年期公債和 Baa 級公司債各半計算，每年扣 0.2% 費用。</li>
+<li><strong>銀行基金：</strong>用 MSCI 世界指數代表（<a href="https://www.alphacubator.com/analysis/WORLD.X" target="_blank" rel="noopener">1996–2000 年</a>、<a href="https://investingintheweb.com/blog/msci-world-index-historical-data/" target="_blank" rel="noopener">2001 年以後</a>），扣掉假設的費用，不是某一檔實際的基金。</li>
+<li><strong>市值型 ETF：</strong>2004 年起是 <a href="https://udn.com/news/story/123006/9497013" target="_blank" rel="noopener">0050 的含息報酬</a>，之前用<a href="https://topforeignstocks.com/indices/the-taiwan-weighted-index-returns-by-year/" target="_blank" rel="noopener">台股加權指數</a>代表。1996–2002 年沒有計入現金股利，數字略為低估。</li>
+<li><strong>股票：</strong>台積電<a href="https://goodinfo.tw/tw/StockBzPerformance.asp?STOCK_ID=2330&amp;RPT_CAT=YEAR" target="_blank" rel="noopener">年底收盤價</a>，加上<a href="https://investor.tsmc.com/chinese/dividends" target="_blank" rel="noopener">歷年股利</a>再投入；宏達電取自<a href="https://www.wantgoo.com/stock/2498/dividend-policy/ex-dividend" target="_blank" rel="noopener">除權息紀錄</a>。</li>
+<li><strong>物價：</strong><a href="https://github.com/datasets/imf-world-economic-outlook" target="_blank" rel="noopener">國際貨幣基金的世界經濟展望資料</a>。</li>
+</ul>
+<p>過去的績效不代表未來。這篇文章是理財教育分享，不是投資建議，做決定前請先評估自己的狀況。</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>從與人接觸談如何溫柔自我照顧：薩提爾模式與安寧助人者的心靈修煉</title>
         <author>
@@ -1028,33 +1148,6 @@
   </iframe></div>
 </div>
 <p><a href="https://aihwai.github.io/media/files/20260821policy of community palliative care.pdf" target="_blank" rel="noopener noreferrer"> 📖 點此下載完整 PDF </a></p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>20261014動物輔助治療SNQ複審簡報摘要</title>
-        <author>
-            <name>Ming-Hwai Lin</name>
-        </author>
-        <link href="https://aihwai.github.io/blog/202610_nycu_community_palliative_care-9/"/>
-        <id>https://aihwai.github.io/blog/202610_nycu_community_palliative_care-9/</id>
-            <category term="身心靈與健康"/>
-            <category term="1.醫學與生命"/>
-
-        <updated>2026-11-10T17:10:04+08:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    線上閱讀：動物輔助治療SNQ複審簡報摘要 📖 點此下載完整 PDF
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p class="align-center">線上閱讀：動物輔助治療SNQ複審簡報摘要</p>
-<div style="width: 100%; margin: 20px 0;">
-<div class="post__iframe"><iframe width="100%" height="850" style="border: 0;" src="https://aihwai.github.io/media/files/20261014AAT_SNQ_PPTshort.pdf" loading="eager" title="PDF 線上閱讀">
-  </iframe></div>
-</div>
-<p><a href="https://aihwai.github.io/media/files/20261014AAT_SNQ_PPTshort.pdf" target="_blank" rel="noopener noreferrer"> 📖 點此下載完整 PDF </a></p>
             ]]>
         </content>
     </entry>
